@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mino's Bingo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo">
+        <h1>Mino's Bingo</h1>
+    </div>
+
+    <div class="container">
+        <div class="sorteados-container">
+            <h2>Números Sorteados</h2>
+            <table id="tabela-sorteados">
+                <tr><th>B</th><th>I</th><th>N</th><th>G</th><th>O</th></tr>
+            </table>
+        </div>
+
+        <div class="central">
+            <div id="numero-destaque">--</div>
+            <button class="botao botao-sortear" id="botao-sortear">Próximo Número</button>
+            <button class="botao botao-repetir" id="botao-repetir">Repetir Número</button>
+            <button class="botao botao-vencedor" id="botao-vencedor">Alerta de Possível Vencedor</button>
+            <button class="botao botao-reiniciar" id="botao-reiniciar">Reiniciar Bingo</button>
+            <div id="mensagem-vitoria" class="mensagem-vitoria" style="display: none;">
+                Alguém ganhou o Bingo!
+            </div>
+        </div>
+
+        <div class="ultimos-container">
+            <h2>Últimos 5 Números</h2>
+            <table id="tabela-ultimos">
+                <tr>
+                    <th colspan="5">Letra e Número</th>
+                </tr>
+                <tr id="ultimos-numeros-linha"></tr>
+            </table>
+            <div class="contador" id="contador-sorteados">Total sorteados: 0</div>
+        </div>
+    </div>
+
+    <script src="index.js">
+    
+    </script>    
+</body>
+</html>

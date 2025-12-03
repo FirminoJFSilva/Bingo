@@ -1,0 +1,140 @@
+        body {
+            font-family: Arial, sans-serif;
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 100px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start; /* Alinhamento superior para melhor visualização */
+            gap: 20px;
+            width: 100%;
+            max-width: 1200px; /* Limite de largura para telas grandes */
+            margin-top: 20px;
+        }
+
+        .sorteados-container, .ultimos-container {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .central {
+            text-align: center;
+            flex: 0 0 300px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        #numero-destaque {
+            font-size: 10em;
+            font-weight: bold;
+            color: white;
+            margin: 20px 0;
+            transition: color 0.3s; /* Adicionado para um efeito visual */
+        }
+
+        #numero-destaque.vencedor {
+            color: red;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid white;
+            padding: 10px;
+            text-align: center;
+            font-size: 1.2em;
+            width: 20%; /* Distribui as colunas BINGO */
+        }
+
+        .botao {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            margin: 5px; /* Espaçamento menor para melhor agrupamento */
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.2s;
+            width: 100%; /* Botões de largura total na coluna central */
+            box-sizing: border-box;
+        }
+
+        .botao-sortear {
+            background-color: #28a745; /* Verde */
+            color: white;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .botao-repetir {
+            background-color: #007BFF; /* Azul forte */
+            color: white;
+        }
+
+        .botao-vencedor {
+            background-color: #ffc107; /* Amarelo */
+            color: black;
+        }
+
+        .botao-reiniciar {
+            background-color: #dc3545; /* Vermelho */
+            color: white;
+        }
+
+        .botao:hover {
+            opacity: 0.8;
+        }
+
+        .mensagem-vitoria {
+            font-size: 1.5em;
+            color: red;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .contador {
+            margin-top: 10px;
+            font-size: 1.2em;
+            color: yellow;
+        }
+
+        .logo {
+            margin-bottom: 20px;
+        }
+
+        .coroa {
+            font-size: 3em;
+            color: gold;
+        }
+
+        .destacado {
+            background-color: #ffc107; /* Amarelo para destaque */
+            color: black;
+            font-weight: bold;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Estilo para a tabela de últimos números */
+        #tabela-ultimos th {
+            background-color: #343a40;
+        }
+        #tabela-ultimos td {
+            font-size: 1.5em;
+            padding: 15px 5px;
+            width: auto;
+        }
